@@ -70,7 +70,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/crest.png" width="42" alt="" />
+ 
   <br />
   <em>“The human element is truly the weakest link in security.”</em>
   <br />
